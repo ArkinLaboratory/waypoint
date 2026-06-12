@@ -73,4 +73,4 @@ swift build && .build/debug/Waypoint          # run a debug build
 ---
 
 Built in the [Arkin Laboratory](https://github.com/ArkinLaboratory). Issues and
-ideas welcome.
+ideas welcome. [MIT licensed](LICENSE).
